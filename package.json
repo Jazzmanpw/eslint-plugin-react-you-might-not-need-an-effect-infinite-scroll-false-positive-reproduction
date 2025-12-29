@@ -1,0 +1,18 @@
+{
+  "name": "infinite-scroll-false-positive",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Reproduction for false positive warnings on infinite scroll pagination pattern",
+  "scripts": {
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "@types/react": "^19.2.7",
+    "eslint": "^9.15.0",
+    "eslint-plugin-react-you-might-not-need-an-effect": "^0.8.2",
+    "globals": "^15.13.0",
+    "react": "^19.2.3",
+    "typescript-eslint": "^8.17.0"
+  }
+}
